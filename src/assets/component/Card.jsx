@@ -27,7 +27,7 @@ function Card() {
             isHidden: false
         }
     ])
-    // 
+    // with set
    const categories = ["all", ...new Set(products.map(el => el.category))]
 const [selected,setSelected]=useState("all")
 const filterproducts= selected==="all" ? products : products.filter(el=>el.category===selected)
